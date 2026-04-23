@@ -1,0 +1,25 @@
+{
+  "name": "pi-agent-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone starter repo for building a custom agent on top of pi-ai and OpenAI OAuth.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "auth:login": "node --import tsx src/cli.ts auth login",
+    "auth:status": "node --import tsx src/cli.ts auth status",
+    "auth:ping": "node --import tsx src/cli.ts auth ping",
+    "chat": "node --import tsx src/cli.ts chat"
+  },
+  "dependencies": {
+    "@mariozechner/pi-ai": "^0.68.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
